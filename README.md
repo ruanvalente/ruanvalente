@@ -4,33 +4,51 @@
 
 Belém, Pará, Brazil · [Portfolio](https://ruanvalente-portfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/ruan-valente/) · [Email](mailto:contato.ruanvalente@gmail.com)
 
-I’m a Frontend Engineer with 5+ years of software engineering experience building and evolving web products in production. My work spans frontend architecture, component design, and the accessibility, performance, and automated tests that keep applications reliable as they grow.
+Frontend Engineer with 5+ years of experience building and evolving product-focused web applications. I work across frontend architecture, design systems, and micro frontends, with an emphasis on accessibility, performance, and automated testing.
+
+## Core technologies
+
+<p>
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
+  <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /></a>
+  <a href="https://angular.dev/"><img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" /></a>
+  <a href="https://vuejs.org/"><img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" /></a>
+  <a href="https://nuxt.com/"><img src="https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white" alt="Nuxt" /></a>
+  <a href="https://flutter.dev/"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /></a>
+  <a href="https://supabase.com/"><img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" /></a>
+  <a href="https://storybook.js.org/"><img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white" alt="Storybook" /></a>
+  <a href="https://vitest.dev/"><img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" /></a>
+  <a href="https://www.cypress.io/"><img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress" /></a>
+</p>
 
 ## What I’m building
 
 ### [Ver-o-Preço](https://github.com/ruanvalente/ver-o-preco-marketplace)
 
-A mobile-first marketplace for buying and selling used goods locally, starting in Pará, Brazil. Buyers can browse listings by category and location and message sellers directly. The codebase is organized by feature and uses Supabase for authentication, image storage, and real-time messaging, with Row Level Security for data access.
+A mobile-first marketplace for buying and selling used goods locally, starting in Pará, Brazil. Buyers can browse listings by category and location and message sellers directly. The project uses feature-based organization, Supabase authentication and storage, real-time messaging, and Row Level Security.
 
 **Next.js · React · TypeScript · Supabase · Vitest** · [Product scope](https://github.com/ruanvalente/ver-o-preco-marketplace/blob/main/PRODUCT.md)
 
 ### [Ninho](https://github.com/ruanvalente/ninho)
 
-A Flutter app that helps children follow visual routines through step-by-step activities. Families can adjust sound, motion, contrast, and text. The app uses MVVM and the Serene Nest design system to support a predictable, low-stimulation experience.
+A Flutter app that helps children follow visual routines through step-by-step activities. Families can adjust sound, motion, contrast, and text. It uses MVVM and the Serene Nest design system for a predictable, low-stimulation experience.
 
 **Flutter · Dart · Material 3 · MVVM** · [Design system](https://github.com/ruanvalente/ninho/blob/main/DESIGN.md) · [Releases](https://github.com/ruanvalente/ninho/releases)
 
-## More projects
+## Selected work
 
 - **[DiaBem](https://github.com/ruanvalente/diabem)** — A mobile-first PWA for personal diabetes tracking with offline access, encrypted local storage, and visual timelines. Built with Next.js and TypeScript.
-- **Conta.AI** — A digital library with a feature-based [Next.js implementation](https://github.com/ruanvalente/contaai) and a [Nuxt implementation](https://github.com/ruanvalente/contaai-nuxt) that separates domain, use cases, and infrastructure.
+- **Conta.AI** — A digital library with a feature-based [Next.js implementation](https://github.com/ruanvalente/contaai) and a [Nuxt implementation](https://github.com/ruanvalente/contaai-nuxt) organized around domain, use cases, and infrastructure.
 - **[NotesShare](https://notes-share-bay.vercel.app/)** — A collaborative web app for sharing classroom notes, built with Next.js, TypeScript, shadcn/ui, and Supabase.
 - **[Angular TDD Example](https://github.com/ruanvalente/angular-tdd-example)** — An Angular practice project with unit and end-to-end test setups.
 
-## Engineering focus
+## How I work
 
-- **Frontend architecture** — React, TypeScript, Next.js, Angular, Vue.js, Nuxt, and Quasar. Component architecture, state management, API integration, and micro frontends.
-- **Design systems and quality** — Storybook, reusable components, accessibility (WCAG), and web performance. Automated testing with Jest, Vitest, Testing Library, and Cypress.
-- **Current exploration** — Full-stack and cloud application architecture, developer experience, and how LLMs and AI agents can support product features and engineering workflows from specification to code review.
+- **Frontend engineering** — Component architecture, state management, API integration, micro frontends, performance, and accessibility guided by WCAG.
+- **Design systems and quality** — Reusable components with Storybook, automated tests with Jest, Vitest, Testing Library, and Cypress, and practices that help prevent regressions.
+- **Software architecture** — Modular application design, maintainability, and evolution of production systems.
+- **AI and developer experience** — Exploring LLMs and AI agents in products and workflows from specification and planning to implementation, testing, and code review.
+- **Growing toward full-stack** — Broadening my experience across cloud and modern application architecture.
 
 > “Let all that you do be done in love.” — 1 Corinthians 16:14 (ESV)
