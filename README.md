@@ -59,6 +59,7 @@ A REST API for sharing video links and organizing them into playlists by categor
 ## Selected work
 
 - **[DiaBem](https://github.com/ruanvalente/diabem)** — A mobile-first PWA for personal diabetes tracking with offline access, encrypted local storage, and visual timelines. Built with Next.js and TypeScript.
+- **[DiaBem iOS](https://github.com/ruanvalente/diabemapp)** — A native iPhone and iPad app for tracking glucose, meals, medication, and notes with timelines and charts. Built with Swift, SwiftUI, and SwiftData, with local data storage and import/export.
 - **Conta.AI** — A digital library with a feature-based [Next.js implementation](https://github.com/ruanvalente/contaai) and a [Nuxt implementation](https://github.com/ruanvalente/contaai-nuxt) organized around domain, use cases, and infrastructure.
 - **[NotesShare](https://notes-share-bay.vercel.app/)** — A collaborative web app for sharing classroom notes, built with Next.js, TypeScript, shadcn/ui, and Supabase.
 - **[Angular TDD Example](https://github.com/ruanvalente/angular-tdd-example)** — An Angular practice project with unit and end-to-end test setups.
