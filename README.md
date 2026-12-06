@@ -1,10 +1,10 @@
 # Ruan Valente
 
-**Frontend Engineer | React, TypeScript, Next.js & Angular | Cloud | Frontend Architecture, Design Systems & AI Agents**
+**Software Engineer | Frontend & Fullstack | React, TypeScript, Node.js, Java & AI Agents**
 
 Belém, Pará, Brazil · [Portfolio](https://ruanvalente-portfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/ruan-valente/) · [Email](mailto:contato.ruanvalente@gmail.com)
 
-Frontend Engineer with 5+ years of experience building and evolving product-focused web applications. My work spans frontend architecture, design systems, and micro frontends, with an emphasis on accessibility, performance, and automated testing. Alongside frontend engineering, I study and build with AI Agents, exploring how agentic workflows can support real products and software development.
+Software Engineer with 5+ years of experience building and evolving product-focused applications. My experience spans frontend engineering, application architecture, cloud, APIs, and automated testing. I’m open to Fullstack opportunities and actively study and build with AI Agents, exploring how they can be applied to real products and software development workflows.
 
 ## Core technologies
 
@@ -30,6 +30,14 @@ Frontend Engineer with 5+ years of experience building and evolving product-focu
   <a href="https://nestjs.com/"><img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" /></a>
   <a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /></a>
   <a href="https://spring.io/projects/spring-boot"><img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" /></a>
+</p>
+
+### AI tools
+
+  <a href="https://openai.com/"><img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" /></a>
+  <a href="https://www.anthropic.com/"><img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic Claude" /></a>
+  <a href="https://github.com/features/copilot"><img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" /></a>
+  <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" /></a>
 </p>
 
 ## What I’m building
