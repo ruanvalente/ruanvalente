@@ -20,6 +20,12 @@ Frontend Engineer with 5+ years of experience building and evolving product-focu
   <a href="https://storybook.js.org/"><img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white" alt="Storybook" /></a>
   <a href="https://vitest.dev/"><img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" /></a>
   <a href="https://www.cypress.io/"><img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress" /></a>
+  <a href="https://elysiajs.com/"><img src="https://img.shields.io/badge/Elysia-7C3AED?style=for-the-badge&logo=elysia&logoColor=white" alt="Elysia" /></a>
+  <a href="https://bun.sh/"><img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white" alt="Bun" /></a>
+  <a href="https://www.ruby-lang.org/"><img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white" alt="Ruby" /></a>
+  <a href="https://rubyonrails.org/"><img src="https://img.shields.io/badge/Rails-CC0000?style=for-the-badge&logo=rubyonrails&logoColor=white" alt="Ruby on Rails" /></a>
+  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
+  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /></a>
 </p>
 
 ## What I’m building
@@ -35,6 +41,20 @@ A mobile-first marketplace for buying and selling used goods locally, starting i
 A Flutter app that helps children follow visual routines through step-by-step activities. Families can adjust sound, motion, contrast, and text. It uses MVVM and the Serene Nest design system for a predictable, low-stimulation experience.
 
 **Flutter · Dart · Material 3 · MVVM** · [Design system](https://github.com/ruanvalente/ninho/blob/main/DESIGN.md) · [Releases](https://github.com/ruanvalente/ninho/releases)
+
+## Backend projects
+
+### [Bunstack Playground](https://github.com/ruanvalente/bunstack-playground)
+
+A full-stack task management application and monorepo demonstrating a typed API, authentication, and modular backend architecture. The API separates domain, use cases, routes, and infrastructure, with SQLite for local development and Supabase for production.
+
+**Bun · Elysia · TypeScript · SQLite · Supabase**
+
+### [Aluraflix API](https://github.com/ruanvalente/challenge_backend_5_alura_api)
+
+A REST API for sharing video links and organizing them into playlists by category. Includes authentication and pagination.
+
+**Ruby · Ruby on Rails · PostgreSQL · RSpec · JWT**
 
 ## Selected work
 
