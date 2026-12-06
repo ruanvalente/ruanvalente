@@ -4,7 +4,7 @@
 
 Belém, Pará, Brazil · [Portfolio](https://ruanvalente-portfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/ruan-valente/) · [Email](mailto:contato.ruanvalente@gmail.com)
 
-Frontend Engineer with 5+ years of experience building and evolving product-focused web applications. I work across frontend architecture, design systems, and micro frontends, with an emphasis on accessibility, performance, and automated testing.
+Frontend Engineer with 5+ years of experience building and evolving product-focused web applications. My work spans frontend architecture, design systems, and micro frontends, with an emphasis on accessibility, performance, and automated testing. Alongside frontend engineering, I study and build with AI Agents, exploring how agentic workflows can support real products and software development.
 
 ## Core technologies
 
