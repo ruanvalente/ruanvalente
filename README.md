@@ -1,87 +1,115 @@
 # Ruan Valente
 
-**Software Engineer | Frontend & Fullstack | React, TypeScript, Node.js, Java & AI Agents**
+**Software Engineer | React, TypeScript, Next.js & Angular | Software Architecture | Cloud & AI Agents**
 
-Belém, Pará, Brazil · [Portfolio](https://ruanvalente-portfolio.vercel.app/) · [LinkedIn](https://linkedin.com/in/ruan-valente/) · [Email](mailto:contato.ruanvalente@gmail.com)
+Belém, Pará, Brazil · Mid-level Frontend Developer at Compass UOL
 
-Software Engineer with 5+ years of experience building and evolving product-focused applications. My experience spans frontend engineering, application architecture, cloud, APIs, and automated testing. I’m open to Fullstack opportunities and actively study and build with AI Agents, exploring how they can be applied to real products and software development workflows.
+[Portfolio (EN)](https://ruanvalente-portfolio.vercel.app/) · [Portfólio (PT-BR)](https://ruanvalente-portfolio.vercel.app/pt-br) · [LinkedIn](https://www.linkedin.com/in/ruan-valente/) · [Resume (EN)](https://ruanvalente-portfolio.vercel.app/ruanvalente-resume-en.pdf) · [Currículo (PT-BR)](https://ruanvalente-portfolio.vercel.app/ruanvalente-resume.pdf) · [Email](mailto:contato.ruanvalente@gmail.com)
 
-## Core technologies
+## About me
 
-<p>
-  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
-  <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /></a>
-  <a href="https://angular.dev/"><img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" /></a>
-  <a href="https://vuejs.org/"><img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" /></a>
-  <a href="https://nuxt.com/"><img src="https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxtdotjs&logoColor=white" alt="Nuxt" /></a>
-  <a href="https://flutter.dev/"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /></a>
-  <a href="https://supabase.com/"><img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" /></a>
-  <a href="https://storybook.js.org/"><img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white" alt="Storybook" /></a>
-  <a href="https://vitest.dev/"><img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" /></a>
-  <a href="https://www.cypress.io/"><img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" alt="Cypress" /></a>
-  <a href="https://elysiajs.com/"><img src="https://img.shields.io/badge/Elysia-7C3AED?style=for-the-badge&logo=elysia&logoColor=white" alt="Elysia" /></a>
-  <a href="https://bun.sh/"><img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white" alt="Bun" /></a>
-  <a href="https://www.ruby-lang.org/"><img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white" alt="Ruby" /></a>
-  <a href="https://rubyonrails.org/"><img src="https://img.shields.io/badge/Rails-CC0000?style=for-the-badge&logo=rubyonrails&logoColor=white" alt="Ruby on Rails" /></a>
-  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
-  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /></a>
-  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /></a>
-  <a href="https://nestjs.com/"><img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" /></a>
-  <a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /></a>
-  <a href="https://spring.io/projects/spring-boot"><img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" /></a>
-</p>
+I'm a software engineer with 5+ years of experience building scalable, product-focused applications, with a strong background in **Frontend Engineering and Software Architecture**.
 
-### AI tools
+My professional work spans e-commerce, telecommunications, financial services, automotive, public health and urban mobility. At Compass UOL, I contribute from technical design through implementation, testing and the evolution of production applications.
 
-  <a href="https://openai.com/"><img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" /></a>
-  <a href="https://www.anthropic.com/"><img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic Claude" /></a>
-  <a href="https://github.com/features/copilot"><img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" /></a>
-  <a href="https://gemini.google.com/"><img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" /></a>
-</p>
+I'm also expanding my work in fullstack development, mobile applications and cloud computing. Through personal projects and study, I explore AI and Agentic Engineering, connecting software architecture, product thinking and human oversight.
 
-## What I’m building
+I'm open to software engineering opportunities, including frontend and fullstack roles.
 
-### [Ver-o-Preço](https://github.com/ruanvalente/ver-o-preco-marketplace)
+## Engineering expertise
 
-A mobile-first marketplace for buying and selling used goods locally, starting in Pará, Brazil. Buyers can browse listings by category and location and message sellers directly. The project uses feature-based organization, Supabase authentication and storage, real-time messaging, and Row Level Security.
+**Frontend & architecture** · React, TypeScript, Next.js, Angular, Vue.js, Nuxt, Quasar, JavaScript, Tailwind CSS, component architecture, Micro Frontends, Design Systems, state management and REST APIs.
 
-**Next.js · React · TypeScript · Supabase · Vitest** · [Product scope](https://github.com/ruanvalente/ver-o-preco-marketplace/blob/main/PRODUCT.md)
+**Quality & product engineering** · Accessibility (WCAG), performance, Storybook, Jest, Vitest, React Testing Library, Cypress, Clean Architecture, SOLID, design patterns, code review and CI/CD.
 
-### [Ninho](https://github.com/ruanvalente/ninho)
+**Backend, mobile & cloud** · Professional collaboration with Node.js, NestJS, Java and Spring; further development through projects with Ruby on Rails, PostgreSQL, Supabase, Flutter, Ionic, Docker, AWS and Azure.
 
-A Flutter app that helps children follow visual routines through step-by-step activities. Families can adjust sound, motion, contrast, and text. It uses MVVM and the Serene Nest design system for a predictable, low-stimulation experience.
+**AI & Agentic Engineering** · LLMs, AI agents, Model Context Protocol (MCP), multi-agent workflows and developer experience, with human review and approval.
 
-**Flutter · Dart · Material 3 · MVVM** · [Design system](https://github.com/ruanvalente/ninho/blob/main/DESIGN.md) · [Releases](https://github.com/ruanvalente/ninho/releases)
+### Technology & tooling
 
-## Backend projects
+Tools I work with professionally and in personal projects. AI tools support development and experimentation, with human review of decisions.
 
-### [Bunstack Playground](https://github.com/ruanvalente/bunstack-playground)
+**Frontend**
 
-A full-stack task management application and monorepo demonstrating a typed API, authentication, and modular backend architecture. The API separates domain, use cases, routes, and infrastructure, with SQLite for local development and Supabase for production.
+[![React](https://img.shields.io/badge/React-263238?style=flat-square&logo=react&logoColor=white)](https://react.dev/) [![TypeScript](https://img.shields.io/badge/TypeScript-263238?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/) [![Next.js](https://img.shields.io/badge/Next.js-263238?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/) [![Angular](https://img.shields.io/badge/Angular-263238?style=flat-square&logo=angular&logoColor=white)](https://angular.dev/) [![Vue.js](https://img.shields.io/badge/Vue.js-263238?style=flat-square&logo=vuedotjs&logoColor=white)](https://vuejs.org/) [![Nuxt](https://img.shields.io/badge/Nuxt-263238?style=flat-square&logo=nuxtdotjs&logoColor=white)](https://nuxt.com/) [![Quasar](https://img.shields.io/badge/Quasar-263238?style=flat-square&logo=quasar&logoColor=white)](https://quasar.dev/)
 
-**Bun · Elysia · TypeScript · SQLite · Supabase**
+**Fullstack, mobile & cloud**
 
-### [Aluraflix API](https://github.com/ruanvalente/challenge_backend_5_alura_api)
+[![Node.js](https://img.shields.io/badge/Node.js-263238?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/) [![NestJS](https://img.shields.io/badge/NestJS-263238?style=flat-square&logo=nestjs&logoColor=white)](https://nestjs.com/) [![Flutter](https://img.shields.io/badge/Flutter-263238?style=flat-square&logo=flutter&logoColor=white)](https://flutter.dev/) [![Supabase](https://img.shields.io/badge/Supabase-263238?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com/) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-263238?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/) [![Docker](https://img.shields.io/badge/Docker-263238?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/) [![AWS](https://img.shields.io/badge/AWS-263238?style=flat-square&logo=amazonwebservices&logoColor=white)](https://aws.amazon.com/) [![Azure](https://img.shields.io/badge/Azure-263238?style=flat-square)](https://azure.microsoft.com/)
 
-A REST API for sharing video links and organizing them into playlists by category. Includes authentication and pagination.
+**Design systems & quality**
 
-**Ruby · Ruby on Rails · PostgreSQL · RSpec · JWT**
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-263238?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/) [![Storybook](https://img.shields.io/badge/Storybook-263238?style=flat-square&logo=storybook&logoColor=white)](https://storybook.js.org/) [![Vitest](https://img.shields.io/badge/Vitest-263238?style=flat-square&logo=vitest&logoColor=white)](https://vitest.dev/) [![Jest](https://img.shields.io/badge/Jest-263238?style=flat-square&logo=jest&logoColor=white)](https://jestjs.io/) [![Cypress](https://img.shields.io/badge/Cypress-263238?style=flat-square&logo=cypress&logoColor=white)](https://www.cypress.io/)
 
-## Selected work
+**AI tools & agentic workflows**
 
-- **[DiaBem](https://github.com/ruanvalente/diabem)** — A mobile-first PWA for personal diabetes tracking with offline access, encrypted local storage, and visual timelines. Built with Next.js and TypeScript.
-- **[DiaBem iOS](https://github.com/ruanvalente/diabemapp)** — A native iPhone and iPad app for tracking glucose, meals, medication, and notes with timelines and charts. Built with Swift, SwiftUI, and SwiftData, with local data storage and import/export.
-- **Conta.AI** — A digital library with a feature-based [Next.js implementation](https://github.com/ruanvalente/contaai) and a [Nuxt implementation](https://github.com/ruanvalente/contaai-nuxt) organized around domain, use cases, and infrastructure.
-- **[NotesShare](https://notes-share-bay.vercel.app/)** — A collaborative web app for sharing classroom notes, built with Next.js, TypeScript, shadcn/ui, and Supabase.
-- **[Angular TDD Example](https://github.com/ruanvalente/angular-tdd-example)** — An Angular practice project with unit and end-to-end test setups.
+[![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-263238?style=flat-square&logo=openai&logoColor=white)](https://openai.com/codex/) [![Claude](https://img.shields.io/badge/Claude-263238?style=flat-square&logo=anthropic&logoColor=white)](https://www.anthropic.com/) [![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-263238?style=flat-square&logo=githubcopilot&logoColor=white)](https://github.com/features/copilot) [![Google Gemini](https://img.shields.io/badge/Google%20Gemini-263238?style=flat-square&logo=googlegemini&logoColor=white)](https://gemini.google.com/) [![OpenCode](https://img.shields.io/badge/OpenCode-263238?style=flat-square)](https://opencode.ai/) [![OpenRouter](https://img.shields.io/badge/OpenRouter-263238?style=flat-square)](https://openrouter.ai/) [![MCP](https://img.shields.io/badge/MCP-263238?style=flat-square)](https://modelcontextprotocol.io/)
+
+## Professional experience
+
+- **Compass UOL · Mid-level Frontend Developer (Oct 2022–present):** led frontend work on a telecommunications project, contributed architecture decisions and code reviews, built corporate design systems, and developed e-commerce components integrated with Oracle Cloud Commerce.
+- **CELK Sistemas · Frontend Developer / Frontend Developer II (Jul 2021–Oct 2022):** contributed to web and mobile public-health systems, real-time incident monitoring, and backend and database integration.
+- **Consórcio SIGTRANS · Junior Frontend Web Developer (Dec 2020–Jul 2021):** developed and modernized government systems for urban mobility and public administration.
+- **Iago Cavalcante Desenvolvimento e Consultoria · Junior Developer (Sep 2020–Sep 2021):** worked on web applications, reusable components, Node.js backend collaboration and relational data modeling.
+
+See my [resume](https://ruanvalente-portfolio.vercel.app/ruanvalente-resume-en.pdf) or [LinkedIn](https://www.linkedin.com/in/ruan-valente/) for my full career history and credentials.
+
+## Featured projects
+
+### [Meu Ritmo](https://meu-ritmo-eight.vercel.app/) · Mobile & accessibility
+
+An adaptive reading and focus app with Brazilian Portuguese text-to-speech, word-by-word highlighting, short focus sessions and light comprehension activities. Designed for offline use without a mandatory account.
+
+**Flutter · Dart** · [Repository](https://github.com/ruanvalente/meu-ritmo)
+
+### [Ver-o-Preço](https://ver-o-preco-marketplace.vercel.app/) · Fullstack & product engineering
+
+A regional marketplace connecting local buyers and sellers in Pará, with product listings, search and filtering, favorites, authentication and server-side authorization.
+
+**Next.js · TypeScript · Supabase · Tailwind CSS** · [Repository](https://github.com/ruanvalente/ver-o-preco-marketplace)
+
+### Ninho · Mobile & inclusive design
+
+A Flutter application for families to organize visual routines and support children's activities with a calm, low-stimulation interface. Emphasizes accessible interactions and maintainable MVVM architecture.
+
+**Flutter · Dart · MVVM** · [Portfolio showcase](https://ruanvalente-portfolio.vercel.app/#projects)
+
+### Raboni · Offline-first mobile engineering
+
+A Bible-study application with search, reading, bookmarks, personal notes and accessibility-focused features, designed for offline use without a mandatory account.
+
+**Flutter · Dart** · Personal project
+
+### [DiaBem](https://diabem.vercel.app/) · Frontend & privacy
+
+An offline-first PWA for organizing diabetes care records, with encrypted local storage, timelines and PDF reports. A personal organization tool, not a medical diagnosis or treatment service.
+
+**Next.js · TypeScript · PWA** · [Repository](https://github.com/ruanvalente/diabem)
+
+### [BunStack Playground](https://github.com/ruanvalente/bunstack-playground) · Backend & Fullstack
+
+A fullstack task management playground with a typed React application and modular Elysia API using Clean Architecture, authentication and relational data storage.
+
+**Bun · Elysia · React · TypeScript · SQLite · Supabase**
+
+[Explore more projects in my portfolio](https://ruanvalente-portfolio.vercel.app/#projects).
 
 ## How I work
 
-- **Frontend engineering** — Component architecture, state management, API integration, micro frontends, performance, and accessibility guided by WCAG.
-- **Design systems and quality** — Reusable components with Storybook, automated tests with Jest, Vitest, Testing Library, and Cypress, and practices that help prevent regressions.
-- **Software architecture** — Modular application design, maintainability, and evolution of production systems.
-- **AI and developer experience** — Exploring LLMs and AI agents in products and workflows from specification and planning to implementation, testing, and code review.
-- **Growing toward full-stack** — Broadening my experience across cloud and modern application architecture.
+- Start from product needs, technical requirements and maintainable architecture.
+- Build accessible, reusable interfaces with design systems and component architecture.
+- Prefer automated tests, code review and measurable performance to prevent regressions.
+- Explore agentic workflows with specialized agents for product, architecture, development, security, review and QA, retaining human approval of critical decisions.
+
+## Education & selected credentials
+
+Systems Analysis and Development · Faculdade VINCIT (2025).
+
+Selected credentials listed in my CV: OpenAI Codex Solutions Practitioner, Codex Deployment Practitioner and Oracle Fusion AI Agent Studio Certified Foundations Associate (Rel 1).
+
+## Let's connect
+
+Interested in collaborating on web or mobile applications, software architecture, cloud solutions or AI-powered products? Reach out through [LinkedIn](https://www.linkedin.com/in/ruan-valente/) or [email](mailto:contato.ruanvalente@gmail.com).
 
 > “Let all that you do be done in love.” — 1 Corinthians 16:14 (ESV)
