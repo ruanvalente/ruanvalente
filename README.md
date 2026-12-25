@@ -57,7 +57,11 @@ See my [resume](https://ruanvalente-portfolio.vercel.app/ruanvalente-resume-en.p
 
 ## Featured projects
 
+The illustrations below are product mockups, not live screenshots.
+
 ### [Meu Ritmo](https://meu-ritmo-eight.vercel.app/) · Mobile & accessibility
+
+![Illustrative reading card with one highlighted word and playback controls.](assets/projects/meu-ritmo.png)
 
 An adaptive reading and focus app with Brazilian Portuguese text-to-speech, word-by-word highlighting, short focus sessions and light comprehension activities. Designed for offline use without a mandatory account.
 
@@ -65,11 +69,15 @@ An adaptive reading and focus app with Brazilian Portuguese text-to-speech, word
 
 ### [Ver-o-Preço](https://ver-o-preco-marketplace.vercel.app/) · Fullstack & product engineering
 
+![Illustrative local marketplace with a search bar and product cards.](assets/projects/ver-o-preco.png)
+
 A regional marketplace connecting local buyers and sellers in Pará, with product listings, search and filtering, favorites, authentication and server-side authorization.
 
 **Next.js · TypeScript · Supabase · Tailwind CSS** · [Repository](https://github.com/ruanvalente/ver-o-preco-marketplace)
 
 ### Ninho · Mobile & inclusive design
+
+![Illustrative visual routines and a matching game on two phone screens.](assets/projects/ninho.png)
 
 A Flutter application for families to organize visual routines and support children's activities with a calm, low-stimulation interface. Emphasizes accessible interactions and maintainable MVVM architecture.
 
@@ -77,17 +85,23 @@ A Flutter application for families to organize visual routines and support child
 
 ### Raboni · Offline-first mobile engineering
 
+![Illustrative Bible reading screen with a bookmark and audio control.](assets/projects/raboni.png)
+
 A Bible-study application with search, reading, bookmarks, personal notes and accessibility-focused features, designed for offline use without a mandatory account.
 
 **Flutter · Dart** · Personal project
 
 ### [DiaBem](https://diabem.vercel.app/) · Frontend & privacy
 
+![Illustrative glucose trend and daily care records with example data.](assets/projects/diabem.png)
+
 An offline-first PWA for organizing diabetes care records, with encrypted local storage, timelines and PDF reports. A personal organization tool, not a medical diagnosis or treatment service.
 
 **Next.js · TypeScript · PWA** · [Repository](https://github.com/ruanvalente/diabem)
 
 ### [BunStack Playground](https://github.com/ruanvalente/bunstack-playground) · Backend & Fullstack
+
+![Illustrative task dashboard and React–Elysia–database architecture.](assets/projects/bunstack.png)
 
 A fullstack task management playground with a typed React application and modular Elysia API using Clean Architecture, authentication and relational data storage.
 
